@@ -71,6 +71,10 @@ main>section:last-child input{border-bottom-color:var(--line-strong) !important}
 main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);margin-right:calc(var(--sb-rail) * -1)}
 }
 
+#sbInq{position:absolute;z-index:2;left:50%;top:calc(40px + clamp(1.125rem,1.8vw,1.875rem));transform:translate(-50%,-50%);font-family:var(--font-sans);font-size:0.88rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;line-height:1;white-space:nowrap;color:var(--sb-paper);text-shadow:0 1px 14px rgba(0,0,0,0.55),0 0 2px rgba(0,0,0,0.35);padding:0.5rem 0.3rem 0.5rem calc(0.3rem + 0.2em);transition:color 2.4s ease-in-out}
+#sbInq:hover{color:var(--sb-paper)}
+@media (max-width:720px){#sbInq{top:calc(40px + 0.95rem);font-size:0.7rem;letter-spacing:0.16em}}
+@media (max-width:640px){#sbInq{top:calc(16px + 0.95rem)}}
 </style>
 </helmet>
 
@@ -84,6 +88,7 @@ main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);mar
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,45,34,0.34),rgba(58,45,34,0.10) 45%,rgba(58,45,34,0.42))"></div>
 <div id="sbHeroScrim" aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 58% 44% at 50% 47%,rgba(45,35,26,0.45),rgba(45,35,26,0.26) 55%,rgba(45,35,26,0) 78%)"></div>
 <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(45,35,26,0.55) 0,rgba(45,35,26,0.55) 4%,rgba(45,35,26,0) 15%,rgba(45,35,26,0) 85%,rgba(45,35,26,0.55) 96%,rgba(45,35,26,0.55) 100%)"></div>
+<a id="sbInq" href="contact.html">Inquire</a>
 <h1 id="sbWordmark" style="margin:0;font-weight:400;position:relative;z-index:1;font-family:var(--font-title);font-size:24pt;letter-spacing:0.5px;text-transform:uppercase;color:var(--sb-paper);transition:color 2.4s ease-in-out;text-align:center;line-height:1">Studio Browne<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> — Interior Design, Beverly Hills &amp; San Francisco</span></h1>
 <div style="position:absolute;bottom:40px;left:50%;transform:translateX(-50%);z-index:1;display:flex;flex-direction:column;align-items:center;gap:0.5rem;text-align:center">
 <div id="sbMark" style="position:relative;height:clamp(38px,4vw,58px);aspect-ratio:1663 / 1330"><div id="sbMarkTint" role="img" aria-label="Studio Browne" style="position:absolute;inset:0;background-color:var(--sb-paper);-webkit-mask:url(assets/images/logo-mark-dark.png) center/contain no-repeat;mask:url(assets/images/logo-mark-dark.png) center/contain no-repeat;transition:background-color 2.4s ease-in-out"></div></div>
@@ -93,8 +98,7 @@ main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);mar
 
 <section class="sb-panel" data-tone="ink" style="background:var(--panel-greige);min-height:38vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(4rem,6vw,5.5rem) clamp(5rem,10vw,10rem) calc(var(--sb-photo-w) * 0.625 + 3.5rem);position:relative">
 <div style="max-width:40ch;text-align:center">
-<div style="font-family:var(--font-sans);font-size:0.72rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-primary);margin-bottom:1.8rem">Studio Browne</div>
-<p style="font-family:var(--font-sans);font-weight:400;font-size:clamp(0.85rem,1.4vw,1.15rem);line-height:1.5;letter-spacing:0.005em;color:var(--text-primary);margin:0;text-wrap:pretty">Studio Browne is a Beverly <span style="white-space:nowrap">Hills-based</span> design practice creating warm, modern homes from natural materials and real craftsmanship. Each is a story told in light, material and space, tuned to the people who&nbsp;live&nbsp;in&nbsp;it.</p>
+<p style="font-family:var(--font-sans);font-weight:400;font-size:clamp(0.85rem,1.4vw,1.15rem);line-height:1.5;letter-spacing:0.005em;color:var(--text-primary);margin:0;text-wrap:pretty">Studio Browne is a Beverly <span style="white-space:nowrap">Hills-based</span> design practice creating warm, modern homes from natural materials and real craftsmanship. Each is a harmonious story told in light, material and space, tuned to the people who&nbsp;live&nbsp;in&nbsp;it.</p>
 </div>
 </section>
 
@@ -108,7 +112,7 @@ main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);mar
 </div>
 
 <section class="sb-panel" data-tone="ink" style="background:var(--panel-stone);min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--sb-photo-w) * 0.625 + 7rem) clamp(5rem,10vw,10rem) clamp(3.5rem,5vw,5rem);position:relative">
-<div class="sb-founder" style="text-align:center;max-width:62ch;margin-top:2.6rem">
+<div class="sb-founder" style="text-align:center;max-width:62ch;margin-top:-0.4rem">
 <p style="font-family:var(--font-sans);font-size:0.72rem;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-primary);margin:0">Matt Browne&nbsp;&nbsp;·&nbsp;&nbsp;Principal</p>
 <p style="font-family:var(--font-sans);font-weight:400;font-size:clamp(0.78rem,1.1vw,0.95rem);line-height:1.6;color:var(--text-secondary);margin:0.9rem 0 0"><style>@media (max-width:860px){.sb-cred-sep{display:none}.sb-cred-2{display:block}}</style><span style="white-space:nowrap">10+ Years Practicing in SF &amp; LA</span><span class="sb-cred-sep">&nbsp;&nbsp;//&nbsp;&nbsp;</span><span class="sb-cred-2" style="white-space:nowrap">UCLA &amp; SMC Interior Architecture</span></p>
 </div>
@@ -301,9 +305,11 @@ class Component extends DCLogic {
     if (c === this._heroTone) return;
     const wm = document.getElementById("sbWordmark");
     const bev = document.getElementById("sbBev");
+    const inq = document.getElementById("sbInq");
     const mk = document.getElementById("sbMarkTint");
     if (wm) wm.style.color = c;
     if (bev) bev.style.color = c;
+    if (inq) inq.style.color = c;
     if (mk) mk.style.backgroundColor = c;
     // The corner letters and nav are fixed and outlive the hero, so they cannot simply
     // inherit the hero tone: _onScroll decides based on what is actually behind them.
