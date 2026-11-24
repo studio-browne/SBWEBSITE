@@ -46,3 +46,10 @@ input.t-label,textarea.t-label{letter-spacing:0.08em !important}
 /* phones: text sits on the same 40px rails as the photos, on every page */
 @media (max-width:720px){.ab{padding-left:0;padding-right:0}}
 .ab-cap{letter-spacing:0.004em}
+
+/* --- Project pages: hero photo runs the full width of the screen --- */
+.hero-bleed .ws-plate{width:100vw !important;max-width:none !important;margin-left:calc(50% - 50vw);aspect-ratio:auto !important;height:min(66.667vw,100svh);border-radius:0 !important}
+.hero-bleed .ws-plate image-slot{width:100% !important;height:100% !important}
+
+/* --- Project pages: location / year line, 2pt smaller on phones --- */
+@media (max-width:760px){.t-label.t-meta{font-size:calc(var(--t-size) - 2pt) !important}}
