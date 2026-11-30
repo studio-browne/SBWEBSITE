@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Client Questionnaire | Studio Browne</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="A few questions about you, your home and how you live in it, so Studio Browne can get to know your project.">
+<link rel="canonical" href="https://www.studio-browne.com/start.html">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="Studio Browne">
+<meta property="og:type" content="website">
+<meta property="og:title" content="New Client Questionnaire | Studio Browne">
+<meta property="og:description" content="A few questions about you, your home and how you live in it, so Studio Browne can get to know your project.">
+<meta property="og:image" content="https://www.studio-browne.com/assets/share/contact.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.studio-browne.com/start.html">
+<meta name="twitter:card" content="summary_large_image">
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="New Client Questionnaire" description="Studio Browne — new client intake questionnaire" -->
+<helmet>
+<script>window.SB_ASSET = "assets";</script>
+<link rel="stylesheet" href="tokens/fonts.css"><link rel="stylesheet" href="tokens/colors.css"><link rel="stylesheet" href="tokens/typography.css"><link rel="stylesheet" href="tokens/spacing.css"><link rel="stylesheet" href="tokens/effects.css"><link rel="stylesheet" href="tokens/type.css"><link rel="stylesheet" href="styles.css"><script src="ds-bundle.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--panel-greige);color:var(--t-ink);font-family:"Spectral",var(--font-serif);-webkit-font-smoothing:antialiased}
+::selection{background:var(--sb-terracotta);color:var(--sb-porcelain)}
+a{color:inherit}
+.q-wrap{width:min(560px,84vw);margin:0 auto;padding:clamp(7rem,12vw,10rem) 0 clamp(5rem,9vw,8rem)}
+.q-eyebrow{text-align:center;margin:0 0 1.2rem}
+.q-h1{text-align:center !important;margin:0 0 1.4rem !important}
+.q-intro{margin:0 0 3.2rem !important}
+.q-sec{border:0;margin:0 0 3rem;padding:0;min-width:0}
+.q-sec legend{padding:0;margin:0 0 1.6rem;width:100%;border-bottom:1px solid rgba(65,63,62,0.3);padding-bottom:0.7rem}
+.q-sec legend span{font-family:var(--font-title);font-weight:400;font-size:var(--t-h2);line-height:1.1;text-transform:uppercase;color:var(--t-ink-strong)}
+.q-sec legend em{float:right;font-style:normal;font-family:"Spectral",var(--font-serif);font-size:var(--t-size);letter-spacing:0.1em;color:var(--t-ink);opacity:0.6;line-height:2}
+.q-f{display:flex;flex-direction:column;gap:0.5rem;margin:0 0 1.8rem}
+.q-f > label,.q-f > .q-lab{font-family:"Spectral",var(--font-serif);font-weight:400;font-size:var(--t-size);line-height:1.6;letter-spacing:0.1em;text-transform:uppercase;color:var(--t-ink-strong)}
+.q-f > label small,.q-lab small{text-transform:none;letter-spacing:0.004em;font-weight:300;opacity:0.75}
+.q-f input[type=text],.q-f input[type=email],.q-f input[type=tel],.q-f input[type=url],.q-f select,.q-f textarea{font-family:"Spectral",var(--font-serif);font-weight:300;font-size:max(var(--t-size),0.95rem);letter-spacing:0.004em;color:var(--t-ink);background:transparent;border:0;border-bottom:1px solid rgba(65,63,62,0.3);border-radius:0;padding:0.5rem 0;outline:none;width:100%;-webkit-appearance:none;appearance:none}
+.q-f textarea{resize:vertical;min-height:4.6rem;line-height:1.55}
+.q-f select{background-image:linear-gradient(45deg,transparent 50%,var(--t-ink) 50%),linear-gradient(135deg,var(--t-ink) 50%,transparent 50%);background-position:calc(100% - 9px) 55%,calc(100% - 4px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:1.4rem;cursor:pointer}
+.q-f input:focus,.q-f select:focus,.q-f textarea:focus{border-bottom-color:var(--t-ink-strong)}
+.q-f ::placeholder{color:var(--t-ink);opacity:0.4}
+.q-two{display:grid;grid-template-columns:1fr 1fr;gap:0 1.6rem}
+.q-opts{display:flex;flex-wrap:wrap;gap:0.55rem 0.55rem;margin-top:0.3rem}
+.q-opts label{position:relative;cursor:pointer}
+.q-opts input{position:absolute;opacity:0;pointer-events:none}
+.q-opts span{display:inline-block;font-family:"Spectral",var(--font-serif);font-weight:400;font-size:var(--t-size);letter-spacing:0.08em;text-transform:uppercase;color:var(--t-ink-strong);border:1px solid rgba(65,63,62,0.35);border-radius:999px;padding:0.5rem 0.9rem;transition:background .25s ease,color .25s ease,border-color .25s ease}
+.q-opts input:checked + span{background:var(--sb-charcoal,#413F3E);border-color:var(--sb-charcoal,#413F3E);color:var(--sb-sand,#CDC0A7)}
+.q-opts input:focus-visible + span{outline:1px solid var(--t-ink-strong);outline-offset:2px}
+.q-submit{margin-top:0.6rem;text-align:center}
+.q-btn{font-family:"Spectral",var(--font-serif);font-weight:400;font-size:var(--t-size);letter-spacing:0.1em;text-transform:uppercase;color:#CDC0A7;background:#413F3E;border:1px solid #413F3E;border-radius:2px;padding:1.15rem 2.2rem;cursor:pointer;transition:background .45s cubic-bezier(.22,1,.36,1),border-color .45s cubic-bezier(.22,1,.36,1)}
+.q-btn:hover{background:var(--sb-terracotta);border-color:var(--sb-terracotta)}
+.q-note{margin-top:1.2rem !important;text-align:center}
+.q-done{display:none;text-align:center}
+.q-done.on{display:block}
+form.off{display:none}
+@media (max-width:760px){.q-wrap{width:auto;padding-left:0;padding-right:0}.q-two{grid-template-columns:1fr}.q-f input[type=text],.q-f input[type=email],.q-f input[type=tel],.q-f input[type=url],.q-f select,.q-f textarea{font-size:16px}}
+</style>
+</helmet>
+
+<x-import component-from-global-scope="StudioBrowneDesignSystem_6dac50.CornerFrame" tone="ink" hide-bottom="{{ true }}" on-home="{{ goHome }}" on-left="{{ goStudio }}" on-right="{{ goWork }}" mark-src="assets/logo-mark.png" hint-size="1px,1px"></x-import>
+
+<main style="width:100%;background:var(--panel-greige)">
+<div class="q-wrap">
+<div class="t-label q-eyebrow">New Client Questionnaire</div>
+<h1 class="t-h1 q-h1">Let&rsquo;s start with you.</h1>
+<p class="t-body q-intro">A few questions so we can get to know you, your home and how you want to live in it. Ten minutes, give or take. Skip anything you&rsquo;re not sure about yet, and nothing here is a&nbsp;commitment.</p>
+
+<form id="sbQ" novalidate>
+<fieldset class="q-sec"><legend><span>About You</span><em>01</em></legend>
+<div class="q-two">
+<div class="q-f"><label for="q-first">First name *</label><input type="text" id="q-first" name="First name" required autocomplete="given-name"></div>
+<div class="q-f"><label for="q-last">Last name *</label><input type="text" id="q-last" name="Last name" required autocomplete="family-name"></div>
+</div>
+<div class="q-two">
+<div class="q-f"><label for="q-email">Email *</label><input type="email" id="q-email" name="Email" required autocomplete="email"></div>
+<div class="q-f"><label for="q-phone">Phone *</label><input type="tel" id="q-phone" name="Phone" required autocomplete="tel"></div>
+</div>
+<div class="q-f"><span class="q-lab">Best way to reach you</span><div class="q-opts" data-name="Best way to reach you">
+<label><input type="radio" name="contact" value="Email"><span>Email</span></label>
+<label><input type="radio" name="contact" value="Phone call"><span>Phone call</span></label>
+<label><input type="radio" name="contact" value="Text"><span>Text</span></label>
+</div></div>
+</fieldset>
+
+<fieldset class="q-sec"><legend><span>The Home</span><em>02</em></legend>
+<div class="q-f"><label for="q-loc">Where is it? <small>(city or neighborhood)</small></label><input type="text" id="q-loc" name="Project location" placeholder="Beverly Hills, CA"></div>
+<div class="q-f"><span class="q-lab">Type of home</span><div class="q-opts" data-name="Type of home">
+<label><input type="radio" name="home" value="House"><span>House</span></label>
+<label><input type="radio" name="home" value="Condo / apartment"><span>Condo / apartment</span></label>
+<label><input type="radio" name="home" value="New build"><span>New build</span></label>
+<label><input type="radio" name="home" value="Vacation home"><span>Vacation home</span></label>
+<label><input type="radio" name="home" value="Other"><span>Other</span></label>
+</div></div>
+<div class="q-f"><span class="q-lab">Do you own it?</span><div class="q-opts" data-name="Ownership">
+<label><input type="radio" name="own" value="Yes, we own it"><span>Yes</span></label>
+<label><input type="radio" name="own" value="In escrow / buying"><span>In escrow / buying</span></label>
+<label><input type="radio" name="own" value="Renting"><span>Renting</span></label>
+</div></div>
+<div class="q-f"><label for="q-hist">Anything we should know about the house? <small>(age, architect, history, quirks)</small></label><textarea id="q-hist" name="About the house" placeholder="A 1920s Spanish Colonial that hasn&rsquo;t been touched since the &rsquo;70s&hellip;"></textarea></div>
+</fieldset>
+
+<fieldset class="q-sec"><legend><span>The Project</span><em>03</em></legend>
+<div class="q-f"><label for="q-goals">Your goals and vision <small>(what you want this home to be, and what&rsquo;s not working now)</small></label><textarea id="q-goals" name="Goals and vision" style="min-height:7rem" placeholder="We want it to feel like us again: warmer, calmer, and built for the way we actually live&hellip;"></textarea></div>
+<div class="q-f"><span class="q-lab">What can we help with? <small>(pick all that apply)</small></span><div class="q-opts" data-name="Scope" data-multi>
+<label><input type="checkbox" value="Full-service interior design"><span>Full-service design</span></label>
+<label><input type="checkbox" value="Remodel / renovation"><span>Remodel / renovation</span></label>
+<label><input type="checkbox" value="New construction"><span>New construction</span></label>
+<label><input type="checkbox" value="Historic restoration"><span>Historic restoration</span></label>
+<label><input type="checkbox" value="Furnishing &amp; styling"><span>Furnishing &amp; styling</span></label>
+<label><input type="checkbox" value="Lighting design"><span>Lighting</span></label>
+<label><input type="checkbox" value="Custom furniture &amp; millwork"><span>Custom furniture &amp; millwork</span></label>
+<label><input type="checkbox" value="Art &amp; antiques sourcing"><span>Art &amp; antiques</span></label>
+<label><input type="checkbox" value="3D rendering &amp; visualization"><span>3D rendering</span></label>
+</div></div>
+<div class="q-f"><label for="q-rooms">Which rooms? <small>(or the whole house)</small></label><input type="text" id="q-rooms" name="Rooms" placeholder="Kitchen, family room, primary suite"></div>
+<div class="q-f"><span class="q-lab">Who else is on the team?</span><div class="q-opts" data-name="Team so far" data-multi>
+<label><input type="checkbox" value="Architect"><span>Architect</span></label>
+<label><input type="checkbox" value="Contractor"><span>Contractor</span></label>
+<label><input type="checkbox" value="Landscape designer"><span>Landscape</span></label>
+<label><input type="checkbox" value="No one yet"><span>No one yet</span></label>
+</div></div>
+<div class="q-two">
+<div class="q-f"><label for="q-start">Ideal start</label><select id="q-start" name="Ideal start"><option value="">Choose</option><option>As soon as possible</option><option>In 1&ndash;3 months</option><option>In 3&ndash;6 months</option><option>6+ months out</option><option>Just exploring</option></select></div>
+<div class="q-f"><label for="q-done">Done by <small>(if there&rsquo;s a date)</small></label><input type="text" id="q-done" name="Done by" placeholder="Before the holidays"></div>
+</div>
+<div class="q-f"><label for="q-budget">Investment range <small>(design, construction &amp; furnishings)</small></label><select id="q-budget" name="Investment range"><option value="">Choose</option><option>Under $150,000</option><option>$150,000&ndash;$350,000</option><option>$350,000&ndash;$750,000</option><option>$750,000&ndash;$1.5M</option><option>$1.5M+</option><option>Not sure yet</option></select></div>
+</fieldset>
+
+<fieldset class="q-sec"><legend><span>How You Live</span><em>04</em></legend>
+<div class="q-f"><label for="q-who">Who lives there? <small>(people, kids, pets)</small></label><input type="text" id="q-who" name="Household" placeholder="Two of us, a toddler and a very large dog"></div>
+<div class="q-f"><label for="q-day">Walk us through a normal day, and a great weekend</label><textarea id="q-day" name="How you live" placeholder="Coffee on the terrace, homework at the island, dinner parties for twelve&hellip;"></textarea></div>
+<div class="q-f"><label for="q-keep">What are you keeping? <small>(art, heirlooms, pieces with a story)</small></label><textarea id="q-keep" name="Keeping" placeholder="My grandmother&rsquo;s secretary desk, the Hockney print&hellip;"></textarea></div>
+</fieldset>
+
+<fieldset class="q-sec"><legend><span>Your Taste</span><em>05</em></legend>
+<div class="q-f"><label for="q-feel">Three words for how it should feel</label><input type="text" id="q-feel" name="Three words" placeholder="Warm, calm, a little moody"></div>
+<div class="q-f"><label for="q-love">Homes, hotels, restaurants or places you love</label><textarea id="q-love" name="Places you love"></textarea></div>
+<div class="q-f"><label for="q-no">Anything you already know you don&rsquo;t want?</label><input type="text" id="q-no" name="Hard no" placeholder="No grey, no open shelving"></div>
+<div class="q-f"><label for="q-links">Pinterest, Instagram or photo links <small>(optional)</small></label><input type="url" id="q-links" name="Inspiration links" placeholder="https://"></div>
+</fieldset>
+
+<fieldset class="q-sec"><legend><span>Last Few</span><em>06</em></legend>
+<div class="q-f"><span class="q-lab">How did you hear about us?</span><div class="q-opts" data-name="Heard about us">
+<label><input type="radio" name="heard" value="Referral"><span>Referral</span></label>
+<label><input type="radio" name="heard" value="Instagram"><span>Instagram</span></label>
+<label><input type="radio" name="heard" value="Houzz"><span>Houzz</span></label>
+<label><input type="radio" name="heard" value="Pinterest"><span>Pinterest</span></label>
+<label><input type="radio" name="heard" value="Google"><span>Google</span></label>
+<label><input type="radio" name="heard" value="Other"><span>Other</span></label>
+</div></div>
+<div class="q-f"><label for="q-ref">If someone referred you, who? <small>(we&rsquo;d love to thank them)</small></label><input type="text" id="q-ref" name="Referred by"></div>
+<div class="q-f"><label for="q-else">Anything else on your mind?</label><textarea id="q-else" name="Anything else"></textarea></div>
+</fieldset>
+
+<div class="q-submit"><button type="submit" class="q-btn">Send to Studio Browne</button>
+<p class="t-body q-note" id="sbQerr" style="display:none">Please add your first and last name, email and phone so we can reply.</p></div>
+</form>
+
+<div class="q-done" id="sbQdone">
+<p class="t-body" style="margin:0 0 0.8rem">Your email should open with everything filled in. Just hit&nbsp;send.</p>
+<p class="t-body" style="margin:0">Nothing opened? Write to <a href="mailto:matt@studio-browne.com" style="border-bottom:1px solid currentColor;text-decoration:none">matt@studio-browne.com</a> or call 310.486.2867. Talk soon.</p>
+</div>
+</div>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      goHome: () => { window.location.href = "index.html"; },
+      goStudio: () => { window.location.href = "studio.html"; },
+      goWork: () => { window.location.href = "work.html"; },
+    };
+  }
+}
+</script>
+<script>
+document.addEventListener("submit", function (e) {
+  var f = e.target; if (!f || f.id !== "sbQ") return;
+  e.preventDefault();
+  var first = f.querySelector("#q-first"), last = f.querySelector("#q-last"), email = f.querySelector("#q-email"), phone = f.querySelector("#q-phone"), err = document.getElementById("sbQerr");
+  var bad = null;
+  if (!first.value.trim()) bad = first;
+  else if (!last.value.trim()) bad = last;
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) bad = email;
+  else if (phone.value.replace(/[^0-9]/g, "").length < 7) bad = phone;
+  if (bad) { err.style.display = "block"; bad.focus(); return; }
+  err.style.display = "none";
+  var lines = [], sec = null;
+  f.querySelectorAll("fieldset").forEach(function (fs) {
+    lines.push("", "— " + fs.querySelector("legend span").textContent.toUpperCase() + " —");
+    fs.querySelectorAll(".q-f").forEach(function (q) {
+      var opts = q.querySelector(".q-opts");
+      if (opts) {
+        var picked = Array.prototype.map.call(opts.querySelectorAll("input:checked"), function (i) { return i.value; });
+        lines.push(opts.getAttribute("data-name") + ": " + (picked.join(", ") || "—"));
+      } else {
+        var el = q.querySelector("input,select,textarea");
+        lines.push(el.name + ": " + (el.value.trim() || "—"));
+      }
+    });
+  });
+  var body = "New client questionnaire" + "\n" + lines.join("\n");
+  var url = "mailto:matt@studio-browne.com?subject=" + encodeURIComponent("New client questionnaire — " + first.value.trim() + " " + last.value.trim()) + "&body=" + encodeURIComponent(body);
+  if (window.__sbQtest) { window.__sbQurl = url; } else { window.location.href = url; }
+  f.classList.add("off");
+  document.getElementById("sbQdone").classList.add("on");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+<style id="paper">html,html body{background:#EEE8DB url(linen-ivory.jpg) repeat !important;background-size:384px 384px !important}[style*="panel-greige"]{background:transparent !important}</style>
+</body>
+</html>
