@@ -168,14 +168,11 @@ form.off{display:none}
 <div class="q-f"><label for="q-else">Anything else on your mind?</label><textarea id="q-else" name="Anything else"></textarea></div>
 </fieldset>
 
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="q-hp">Leave this empty</label><input type="text" id="q-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>
 <div class="q-submit"><button type="submit" class="q-btn">Send to Studio Browne</button>
 <p class="t-body q-note" id="sbQerr" style="display:none">Please add your first and last name, email and phone so we can reply.</p></div>
 </form>
 
-<div class="q-done" id="sbQdone">
-<p class="t-body" style="margin:0 0 0.8rem">Your email should open with everything filled in. Just hit&nbsp;send.</p>
-<p class="t-body" style="margin:0">Nothing opened? Write to <a href="mailto:matt@studio-browne.com" style="border-bottom:1px solid currentColor;text-decoration:none">matt@studio-browne.com</a> or call 310.486.2867. Talk soon.</p>
-</div>
 </div>
 </main>
 </x-dc>
@@ -200,28 +197,43 @@ document.addEventListener("submit", function (e) {
   else if (!last.value.trim()) bad = last;
   else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) bad = email;
   else if (phone.value.replace(/[^0-9]/g, "").length < 7) bad = phone;
-  if (bad) { err.style.display = "block"; bad.focus(); return; }
+  if (bad) { err.textContent = "Please add your first and last name, email and phone so we can reply."; err.style.display = "block"; bad.focus(); return; }
   err.style.display = "none";
-  var lines = [], sec = null;
+  var data = {}, n = 0;
   f.querySelectorAll("fieldset").forEach(function (fs) {
-    lines.push("", "— " + fs.querySelector("legend span").textContent.toUpperCase() + " —");
+    n++;
+    data["Section " + n] = fs.querySelector("legend span").textContent.toUpperCase();
     fs.querySelectorAll(".q-f").forEach(function (q) {
       var opts = q.querySelector(".q-opts");
       if (opts) {
         var picked = Array.prototype.map.call(opts.querySelectorAll("input:checked"), function (i) { return i.value; });
-        lines.push(opts.getAttribute("data-name") + ": " + (picked.join(", ") || "—"));
+        data[opts.getAttribute("data-name")] = picked.join(", ") || "—";
       } else {
         var el = q.querySelector("input,select,textarea");
-        lines.push(el.name + ": " + (el.value.trim() || "—"));
+        data[el.name] = el.value.trim() || "—";
       }
     });
   });
-  var body = "New client questionnaire" + "\n" + lines.join("\n");
-  var url = "mailto:matt@studio-browne.com?subject=" + encodeURIComponent("New client questionnaire — " + first.value.trim() + " " + last.value.trim()) + "&body=" + encodeURIComponent(body);
-  if (window.__sbQtest) { window.__sbQurl = url; } else { window.location.href = url; }
-  f.classList.add("off");
-  document.getElementById("sbQdone").classList.add("on");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (f.querySelector("#q-hp").value) { window.location.href = "thank-you.html"; return; }
+  data._subject = "New client questionnaire — " + first.value.trim() + " " + last.value.trim();
+  data._replyto = email.value.trim();
+  if (window.__sbQtest) { window.__sbQdata = data; return; }
+  var btn = f.querySelector(".q-btn"), label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Sending\u2026";
+  fetch("https://formspree.io/f/mpprqopg", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify(data)
+  }).then(function (r) { return { ok: r.ok }; })
+    .then(function (res) {
+      if (res.ok) { window.location.href = "thank-you.html"; }
+      else { throw new Error("send failed"); }
+    })
+    .catch(function () {
+      btn.disabled = false; btn.textContent = label;
+      err.innerHTML = "Something went wrong sending your answers. Please try again, or write to <a href=\"mailto:matt@studio-browne.com\" style=\"border-bottom:1px solid currentColor;text-decoration:none\">matt@studio-browne.com</a> or call 310.486.2867.";
+      err.style.display = "block";
+    });
 });
 </script>
 <style id="paper">html,html body{background:#EEE8DB url(linen-ivory.jpg) repeat !important;background-size:384px 384px !important}[style*="panel-greige"]{background:transparent !important}</style>

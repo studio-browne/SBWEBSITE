@@ -99,6 +99,7 @@ main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);mar
 #sbInq:hover{color:var(--sb-paper)}
 @media (max-width:720px){#sbInq{top:calc(40px + 0.95rem);font-size:0.7rem;letter-spacing:0.16em}}
 @media (max-width:640px){#sbInq{top:calc(16px + 0.95rem)}}
+@media (max-width:760px){.sb-ba-sec{padding:clamp(3rem,10vw,4rem) 0 !important}.sb-ba{grid-template-columns:1fr !important;gap:2.6rem !important;width:100%}.sb-ba figure{width:100%}.sb-ba-frame{width:100%;box-sizing:border-box}.sb-ba image-slot{width:100% !important}}
 </style>
 </helmet>
 
@@ -204,6 +205,28 @@ main>section[data-screen-label="Hero"]{margin-left:calc(var(--sb-rail) * -1);mar
 <image-slot alt="Filbert, a 1914 Russian Hill flat with bay windows, San Francisco" id="home-filbert-detail" src="assets/images/filbert/proj-canon-g1.webp" shape="rect" placeholder="Drop a detail photo" style="display:block;width:clamp(260px,24vw,440px);aspect-ratio:4 / 5;box-shadow:var(--shadow-inset)"></image-slot>
 </div>
 <span style="font-family:var(--font-sans);font-size:0.7rem;font-weight:600;letter-spacing:0.24em;text-transform:uppercase;color:var(--text-primary);border-bottom:1px solid var(--line-strong);padding-bottom:4px"><a href="filbert.html">View Project</a></span>
+</div>
+</section>
+
+<section data-screen-label="Before and After" class="sb-panel sb-ba-sec" data-tone="ink" style="background:var(--panel-stone);display:flex;flex-direction:column;align-items:center;padding:clamp(4.5rem,8vw,6.5rem) clamp(2rem,6vw,6rem)">
+<div style="display:flex;flex-direction:column;align-items:center;gap:0.9rem;text-align:center;margin-bottom:clamp(2.4rem,4vw,3.4rem)">
+<div style="font-family:var(--font-sans);font-size:0.68rem;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--text-secondary)">Before &amp; After</div>
+<h3 style="font-family:var(--font-title);font-weight:400;font-size:clamp(1.6rem,3vw,2.6rem);text-transform:uppercase;letter-spacing:0.04em;margin:0;color:var(--text-primary)">Primary Bath</h3>
+<div style="font-family:var(--font-sans);font-size:0.68rem;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--text-secondary)">Design Concept</div>
+</div>
+<div class="sb-ba" style="display:grid;grid-template-columns:auto auto;gap:clamp(2rem,4vw,4rem);align-items:start;justify-content:center">
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center">
+<div class="sb-ba-frame" style="background:var(--sb-paper);padding:10px;border:1px solid var(--line-strong);box-shadow:var(--shadow-md)">
+<image-slot alt="Primary bathroom before: white tile vanity and marble-look floor" id="home-bath-before" src="assets/images/homepage/bath-before.webp" shape="rect" placeholder="Drop a 4:5 photo" style="display:block;width:clamp(260px,24vw,440px);aspect-ratio:4 / 5;box-shadow:var(--shadow-inset)"></image-slot>
+</div>
+<figcaption style="font-family:var(--font-sans);font-size:0.68rem;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--text-primary);margin-top:1.1rem">Before</figcaption>
+</figure>
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center">
+<div class="sb-ba-frame" style="background:var(--sb-paper);padding:10px;border:1px solid var(--line-strong);box-shadow:var(--shadow-md)">
+<image-slot alt="Primary bathroom after: plaster arches, walnut vanities, beamed ceiling and stone floor by Studio Browne" id="home-bath-after" src="assets/images/homepage/bath-after.webp" shape="rect" placeholder="Drop a 4:5 photo" style="display:block;width:clamp(260px,24vw,440px);aspect-ratio:4 / 5;box-shadow:var(--shadow-inset)"></image-slot>
+</div>
+<figcaption style="font-family:var(--font-sans);font-size:0.68rem;font-weight:500;letter-spacing:0.24em;text-transform:uppercase;color:var(--text-primary);margin-top:1.1rem">After</figcaption>
+</figure>
 </div>
 </section>
 
